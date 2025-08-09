@@ -1,0 +1,7 @@
+{
+  "name": "VIACTOps",
+  "dockerComposeFile": "../docker-compose.dev.yml",
+  "service": "viact-ops",
+  "workspaceFolder": "/workspace",
+  "updateRemoteUserUID": false
+}

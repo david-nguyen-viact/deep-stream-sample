@@ -1,0 +1,16 @@
+version: "3.3"
+
+services:
+  viact-ops:
+    image: 192.168.1.123:9004/deepstream71-gc-triton-devel-devcontainer
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    volumes:
+      - .:/workspace
+    environment:
+      - DJANGO_CONFIGURATION=development
+      - DJANGO_SETTINGS_MODULE=viact.settings
+
+networks:
+  viact-ops:
